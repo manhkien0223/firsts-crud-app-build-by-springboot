@@ -1,4 +1,4 @@
-package com.kzone.my_prj.services;
+package com.kzone.my_prj.security.services;
 
 import lombok.NonNull;
 import org.springframework.security.core.userdetails.UserDetails;

@@ -8,6 +8,7 @@ public class MyPrjApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MyPrjApplication.class, args);
+
 	}
 
 }

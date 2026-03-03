@@ -1,4 +1,4 @@
-package com.kzone.my_prj.services;
+package com.kzone.my_prj.security.services;
 
 import java.util.Collection;
 import java.util.List;
