@@ -25,10 +25,10 @@ public class RefreshToken {
     @Column(nullable = false, unique = true)
     private String token;
 
-    @Column(nullable = true)
-    private Date expiryDate;
+    @Column(nullable = false, columnDefinition = "DATETIME")
+    private Instant expiryDate;
 
-    public RefreshToken(User user,String token, Date expiryDate){
+    public RefreshToken(User user,String token, Instant expiryDate){
         this.token = token;
         this.user = user;
         this.expiryDate = expiryDate;

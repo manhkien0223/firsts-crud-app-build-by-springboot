@@ -25,6 +25,7 @@ public class UserDetailsImpl implements UserDetails {
 
     private final String username;
 
+    @Getter
     private final String email;
 
     @JsonIgnore
@@ -71,6 +72,7 @@ public class UserDetailsImpl implements UserDetails {
     public String getUsername() {
         return username;
     }
+
     @Override
     public boolean isAccountNonExpired() {
         return true;
